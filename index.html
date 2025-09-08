@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paresh Mahajan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header>
+        <a href="#home" class="logo">Paresh Mahajan</a>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+                 <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Paresh Mahajan</span><br>Data Analyst</h1>
+            <p>I create beautiful, functional websites and Learning Data-science and Machine Learning.</p>
+            <button onclick="downloadResume()" class="cta-button" style="margin-left: 1rem;">Resume</button>
+        </div>
+        <div class="hero-image">
+            <img src="121.png" alt="Hero Image">
+        </div>
+        <div class="scroll-down">
+            <p>Scroll Down</p>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hello! I'm a passionate Data Analyst with expertise in transforming raw data into meaningful insights. I enjoy uncovering patterns, solving complex business problems, and presenting findings through clear, interactive visualizations.</p> <p>When I'm not analyzing data, you can find me exploring advanced analytics tools, contributing to open-source data projects, or sharing knowledge with the data community. I believe in continuous learning and staying updated with the latest trends in data science, machine learning, and business intelligence.</p><div class="skills">
+                    <span class="skill-tag html"><i class="fab fa-html5"></i><span>HTML</span></span>
+                    <span class="skill-tag css"><i class="fab fa-css3-alt"></i><span>CSS</span></span>
+                    <span class="skill-tag javascript"><i class="fab fa-js-square"></i><span>JavaScript</span></span>
+                    <span class="skill-tag python"><i class="fab fa-python"></i><span>Python</span></span>
+                    <span class="skill-tag firebase"><i class="fas fa-fire"></i><span>Firebase</span></span>
+                    <span class="skill-tag supabase"><i class="fas fa-database"></i><span>Supabase</span></span>
+                    <span class="skill-tag mongodb"><i class="fas fa-database"></i><span>MongoDB</span></span>
+                    <span class="skill-tag mysql"><i class="fas fa-database"></i><span>MySQL</span></span>
+                    <span class="skill-tag tensorflow"><i class="fas fa-brain"></i><span>TensorFlow</span></span>
+                    <span class="skill-tag numpy"><i class="fas fa-calculator"></i><span>NumPy</span></span>
+                    <span class="skill-tag pandas"><i class="fas fa-table"></i><span>Pandas</span></span>
+                    <span class="skill-tag matplotlib"><i class="fas fa-chart-line"></i><span>Matplotlib</span></span>
+                    <span class="skill-tag powerbi"><i class="fas fa-chart-bar"></i><span>Power BI</span></span>
+                    
+                </div>
+            </div>
+            <div class="about-image">
+                <video src="11.mp4" autoplay muted loop></video>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="technical-skills">
+                <h3 class="skills-subtitle">Technical Skills</h3>
+                <div class="skills">
+                    <span class="skill-tag html"><i class="fab fa-html5"></i><span>HTML</span></span>
+                    <span class="skill-tag css"><i class="fab fa-css3-alt"></i><span>CSS</span></span>
+                    <span class="skill-tag javascript"><i class="fab fa-js-square"></i><span>JavaScript</span></span>
+                    <span class="skill-tag python"><i class="fab fa-python"></i><span>Python</span></span>
+                    <span class="skill-tag firebase"><i class="fas fa-fire"></i><span>Firebase</span></span>
+                    <span class="skill-tag supabase"><i class="fas fa-database"></i><span>Supabase</span></span>
+                    <span class="skill-tag mongodb"><i class="fas fa-database"></i><span>MongoDB</span></span>
+                    <span class="skill-tag mysql"><i class="fas fa-database"></i><span>MySQL</span></span>
+                    <span class="skill-tag tensorflow"><i class="fas fa-brain"></i><span>TensorFlow</span></span>
+                    <span class="skill-tag numpy"><i class="fas fa-calculator"></i><span>NumPy</span></span>
+                    <span class="skill-tag pandas"><i class="fas fa-table"></i><span>Pandas</span></span>
+                    <span class="skill-tag matplotlib"><i class="fas fa-chart-line"></i><span>Matplotlib</span></span>
+                    <span class="skill-tag powerbi"><i class="fas fa-chart-bar"></i><span>Power BI</span></span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i><span>AWS</span></span>
+                </div>
+            </div>
+            
+            <div class="soft-skills">
+                <h3 class="skills-subtitle">Soft Skills</h3>
+                <div class="skills">
+                    <span class="skill-tag soft"><i class="fas fa-lightbulb"></i><span>Problem Solving</span></span>
+                    <span class="skill-tag soft"><i class="fas fa-users"></i><span>Team Work</span></span>
+                    <span class="skill-tag soft"><i class="fas fa-clock"></i><span>Time Management</span></span>
+                    <span class="skill-tag soft"><i class="fas fa-chart-line"></i><span>Adaptability</span></span>
+                    <span class="skill-tag soft"><i class="fas fa-comments"></i><span>Communication</span></span>
+                    <span class="skill-tag soft"><i class="fas fa-eye"></i><span>Attention to Detail</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="filter-buttons">
+            <button class="filter-button active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="ai">AI Driven</button>
+            <button class="filter-button" data-filter="self-made">Self Made</button>
+        </div>
+        <div class="projects-grid">
+            <a href="finance-dashboard.html" class="project-card" data-category="ai">
+                <div class="project-image">
+                    <img src="1.png" alt="AI Project 1">
+                </div>
+                <div class="project-info">
+                    <h3>Finance-Dashboard.AI</h3>
+                    <p>An AI-powered financial dashboard that provides insights and analytics for personal finance management.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">R</span>
+                    </div>
+                </div>
+            </a>
+            <a href="expenses-analysis.html" class="project-card" data-category="ai">
+                <div class="project-image">
+                    <img src="3.png" alt="AI Project 2">
+                </div>
+                <div class="project-info">
+                    <h3>Expenses-Analysis.AI</h3>
+                    <p>An AI-powered tool that analyzes spending habits and provides insights for better financial management.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Typescript</span>
+                        <span class="project-tag">Firebase</span>
+                        <span class="project-tag">Tailwind</span>
+                    </div>
+                </div>
+            </a>
+            <a href="portfolio.html" class="project-card" data-category="self-made">
+                <div class="project-image">
+                    <img src="111.png" alt="Self-Made Project 1">
+                </div>
+                <div class="project-info">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A portfolio website showcasing my skills, projects, and experiences with interactive animations and responsive design.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                </div>
+            </a>
+
+<a href="portfolio.html" class="project-card" data-category="self-made">
+                <div class="project-image">
+                    <img src="22.png" alt="Self-Made Project 1">
+                </div>
+                <div class="project-info">
+                    <h3>Stock-Analysis</h3>
+                    <p>A stock analysis tool that provides insights into stock performance and trends.</p>
+                    <div class="project-tags">
+                    </div>
+                </div>
+            </a>
+
+
+
+            <a href="rockpaper-game.html" class="project-card" data-category="self-made">
+                <div class="project-image">
+                    <img src="2.png" alt="Self-Made Project 3">
+                </div>
+                <div class="project-info">
+                    <h3>Rockpaper Game </h3>
+                    <p>Rock-paper-scissors game built with Cpp.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">C++</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Let's Work Together</h3>
+                <p>Have a project in mind or want to discuss potential opportunities? I'm always open to connecting with new people and exploring exciting projects.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i>📧</i>
+                        <span>Pareshmahajan553@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i>📱</i>
+                        <span>7498193138</span>
+                    </div>
+                    <div class="contact-item">
+                        <i>📍</i>
+                        <span>Shirpur</span>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://github.com/PareshMahajan1/" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/paresh-mahajan-123456789/" class="social-link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+<script src="script.js"></script>
+</body>
+</html>
